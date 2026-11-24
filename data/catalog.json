@@ -4,9 +4,13 @@
     "division": "Solid Waste Management Services",
     "section": "Collections",
     "yearly_volume": 24448,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "The lid on your City-issued garbage, recycling or green bin is cracked, broken or has come off its hinge.",
+    "examples": [
+      "The lid on my blue bin snapped off",
+      "my green bin lid is cracked and raccoons get in",
+      "garbage cart lid hinge broke, it won't close"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -14,9 +18,13 @@
     "division": "Municipal Licensing & Standards",
     "section": "Investigation Services",
     "yearly_volume": 17079,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A building or property isn't being kept up to the City's maintenance standards, such as rental repairs not done, mould, broken windows, pests, or a rundown exterior.",
+    "examples": [
+      "My landlord won't fix the leaking ceiling in my apartment",
+      "the house next door has broken windows and a falling-apart porch",
+      "mice and mould in my rental unit and the owner ignores it"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -24,9 +32,13 @@
     "division": "Municipal Licensing & Standards",
     "section": "Toronto Animal Services",
     "yearly_volume": 15513,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A dead wild animal (raccoon, squirrel, bird, skunk, etc.) needs to be removed from a street, sidewalk, park or yard.",
+    "examples": [
+      "There's a dead raccoon on the sidewalk in front of my house",
+      "dead pigeon in the park near the playground",
+      "a skunk got hit and is lying on the road"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -34,9 +46,13 @@
     "division": "Municipal Licensing & Standards",
     "section": "Toronto Animal Services",
     "yearly_volume": 15192,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A wild animal is hurt, sick, trapped or behaving strangely and needs help from Animal Services.",
+    "examples": [
+      "A raccoon is limping and looks sick in my backyard",
+      "there's a goose with a broken wing by the pond",
+      "a squirrel is stuck in the fence and can't get out"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -44,9 +60,13 @@
     "division": "Environment, Climate & Forestry",
     "section": "Forestry Operations",
     "yearly_volume": 12873,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A City-owned tree on the street or boulevard needs branches trimmed, for example branches blocking a sign, light, sidewalk or touching a house.",
+    "examples": [
+      "The city tree out front has branches hanging over the sidewalk",
+      "branches from the boulevard tree are blocking the stop sign",
+      "please trim the street tree, it's touching my roof"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -54,9 +74,13 @@
     "division": "Transportation Services",
     "section": "Road Operations",
     "yearly_volume": 11304,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "There is a pothole or other damage on the road surface, such as broken asphalt or a rough patch.",
+    "examples": [
+      "Huge pothole in the middle of my street",
+      "the road is all broken up near the intersection",
+      "my car hit a deep hole on Dundas"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -64,9 +88,13 @@
     "division": "Solid Waste Management Services",
     "section": "Collections",
     "yearly_volume": 11238,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "The body or handle of your City bin is cracked, split or broken (not the lid or wheels).",
+    "examples": [
+      "The handle on my garbage bin broke off",
+      "big crack down the side of my recycling bin",
+      "the bottom of my green bin split open"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -74,9 +102,13 @@
     "division": "Transportation Services",
     "section": "Road Operations",
     "yearly_volume": 10241,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A City sidewalk hasn't been plowed or cleared of snow after a snowfall.",
+    "examples": [
+      "The sidewalk on my street still hasn't been plowed",
+      "snow on the sidewalk is too deep to walk through",
+      "sidewalk plow skipped our block"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -84,9 +116,13 @@
     "division": "Solid Waste Management Services",
     "section": "Collections",
     "yearly_volume": 9159,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "Your household garbage was put out on the right day but the truck didn't collect it.",
+    "examples": [
+      "They didn't pick up my garbage this week",
+      "garbage truck missed our house",
+      "trash still sitting at the curb from yesterday"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -94,9 +130,13 @@
     "division": "Solid Waste Management Services",
     "section": "Collections",
     "yearly_volume": 8634,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A bulky item like a couch, mattress or other furniture was put out for collection and wasn't picked up.",
+    "examples": [
+      "My old couch is still on the curb, nobody took it",
+      "mattress was left behind on garbage day",
+      "the city didn't collect the table and chairs I put out"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -104,9 +144,13 @@
     "division": "Municipal Licensing & Standards",
     "section": "Bylaw Enforcement",
     "yearly_volume": 8507,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "Loud music, speakers, amplified sound or musical instruments from a home, business or event are disturbing people.",
+    "examples": [
+      "Neighbours blasting music every night until 2am",
+      "the bar down the street has speakers on the patio really loud",
+      "someone plays drums all evening and it shakes my walls"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -114,9 +158,13 @@
     "division": "Solid Waste Management Services",
     "section": "Collections",
     "yearly_volume": 8370,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "Your blue bin recycling was set out on collection day but wasn't picked up.",
+    "examples": [
+      "Blue bin wasn't emptied this week",
+      "recycling truck skipped my house",
+      "my recycling is still full at the curb"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -124,9 +172,13 @@
     "division": "Environment, Climate & Forestry",
     "section": "Forestry Operations",
     "yearly_volume": 8227,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A tree or large branch has fallen or is about to fall, blocking a road or sidewalk or causing danger, often after a storm.",
+    "examples": [
+      "A big branch fell and is blocking the road",
+      "tree came down in the storm onto the sidewalk",
+      "huge limb is hanging and about to fall on cars"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -134,9 +186,13 @@
     "division": "Solid Waste Management Services",
     "section": "Collections",
     "yearly_volume": 8008,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "Your green bin (food and organic waste) was set out on collection day but wasn't picked up.",
+    "examples": [
+      "Green bin not picked up today",
+      "my compost bin is still full, they missed it",
+      "organics weren't collected on our street"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -144,9 +200,13 @@
     "division": "Solid Waste Management Services",
     "section": "Collections",
     "yearly_volume": 6970,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "Someone has dumped garbage, furniture or junk on public land like a street, boulevard, lane or roadside.",
+    "examples": [
+      "Someone dumped a pile of old tires in the laneway",
+      "bags of trash dumped on the boulevard by the bus stop",
+      "a fridge was left on the side of the road"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -154,9 +214,13 @@
     "division": "Toronto Water",
     "section": "District Ops",
     "yearly_volume": 6712,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "The drain pipe from your house to the City sewer is blocked, causing sewage to back up into your basement or drains.",
+    "examples": [
+      "Sewage is backing up into my basement floor drain",
+      "toilets and sinks won't drain, plumber says it's the city side",
+      "basement drain overflowing with dirty water"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -164,9 +228,13 @@
     "division": "Transportation Services",
     "section": "Road Operations",
     "yearly_volume": 6435,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A road hasn't been plowed after a snowfall, or the plowing was incomplete.",
+    "examples": [
+      "Our street hasn't been plowed since the storm",
+      "the road is covered in snow and cars are getting stuck",
+      "plows only did half the street"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -174,9 +242,13 @@
     "division": "Transportation Services",
     "section": "Road Operations",
     "yearly_volume": 6426,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "Something on the road is in the way or a hazard, like fallen objects, construction debris, glass or spilled material.",
+    "examples": [
+      "There's a wooden pallet in the middle lane",
+      "broken glass all over the road after an accident",
+      "gravel and junk spilled across the street"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -184,9 +256,13 @@
     "division": "Transportation Services",
     "section": "Road Operations",
     "yearly_volume": 5816,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A City snowplow left a pile of snow blocking the end of your driveway.",
+    "examples": [
+      "The plow buried the end of my driveway",
+      "can't get my car out, snowbank from the city plow",
+      "plow left a huge wall of snow across my driveway"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -194,9 +270,13 @@
     "division": "Solid Waste Management Services",
     "section": "Collections",
     "yearly_volume": 5763,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "You need household hazardous waste collected, such as paint, batteries, oil, propane tanks, chemicals or electronics.",
+    "examples": [
+      "How do I get rid of old paint cans and batteries",
+      "need someone to pick up leftover motor oil and chemicals",
+      "I have propane tanks I need to dispose of"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -204,9 +284,13 @@
     "division": "Transportation Services",
     "section": "TMC",
     "yearly_volume": 5756,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A street name sign or traffic sign (like a stop sign) is missing, knocked down, bent, faded or turned the wrong way.",
+    "examples": [
+      "The stop sign at our corner was knocked over",
+      "street name sign is missing",
+      "a speed limit sign is bent and facing the wrong way"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -214,9 +298,13 @@
     "division": "Transportation Services",
     "section": "TMC",
     "yearly_volume": 5585,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A traffic light or pedestrian signal is not working properly, such as stuck, flashing, dark, or the walk button doesn't work.",
+    "examples": [
+      "The traffic light is stuck on red",
+      "lights at the intersection are completely out",
+      "pedestrian walk signal never comes on"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -224,9 +312,13 @@
     "division": "Municipal Licensing & Standards",
     "section": "Investigation Services",
     "yearly_volume": 5445,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A property is being used or built on in a way that may break zoning rules, like an illegal business in a home, too many units, or parking on the front lawn.",
+    "examples": [
+      "Neighbour is running a car repair shop out of his garage",
+      "they turned the house into a rooming house with like 10 people",
+      "someone is parking cars on their front lawn"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -234,9 +326,13 @@
     "division": "Municipal Licensing & Standards",
     "section": "Investigation Services",
     "yearly_volume": 5154,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "Garbage, junk or debris is piling up or has been dumped on a private property.",
+    "examples": [
+      "The house next door has garbage piled up in the yard",
+      "someone's backyard is full of junk and old appliances",
+      "a vacant lot is covered in trash bags"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -244,9 +340,13 @@
     "division": "Municipal Licensing & Standards",
     "section": "Investigation Services",
     "yearly_volume": 5131,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "Grass or weeds on a private property are overgrown, or there are prohibited plants like giant hogweed or poison ivy.",
+    "examples": [
+      "The neighbour's lawn is knee-high and full of weeds",
+      "there's giant hogweed growing in the yard next door",
+      "abandoned house with grass taller than the fence"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -254,9 +354,13 @@
     "division": "Transportation Services",
     "section": "Right of Way (ROW)",
     "yearly_volume": 4802,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "Something private is taking up City land, like a fence, structure, landscaping, or items placed on the boulevard or sidewalk.",
+    "examples": [
+      "The neighbour built their fence onto the city boulevard",
+      "a business has put planters and signs all over the sidewalk",
+      "someone put a big rock garden on the city strip blocking the path"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -264,9 +368,13 @@
     "division": "Solid Waste Management Services",
     "section": "Collections",
     "yearly_volume": 4777,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "Your blue recycling bin is missing or was stolen.",
+    "examples": [
+      "My blue bin is gone",
+      "someone stole our recycling bin",
+      "recycling bin went missing after pickup"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -274,9 +382,13 @@
     "division": "Solid Waste Management Services",
     "section": "Collections",
     "yearly_volume": 4483,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "Your City garbage bin is missing or was stolen.",
+    "examples": [
+      "Our garbage bin disappeared",
+      "my grey garbage cart was stolen",
+      "can't find my garbage bin since collection day"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -284,9 +396,13 @@
     "division": "Solid Waste Management Services",
     "section": "Collections",
     "yearly_volume": 4213,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "Your green bin for food and organic waste is missing or stolen and needs replacing.",
+    "examples": [
+      "My green bin is missing",
+      "someone took our compost bin",
+      "need a new green bin, ours was stolen"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -294,9 +410,13 @@
     "division": "Municipal Licensing & Standards",
     "section": "Bylaw Enforcement",
     "yearly_volume": 3780,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "Construction work is making noise outside allowed hours, like early morning, late evening or on Sundays/holidays.",
+    "examples": [
+      "Construction crew starts jackhammering at 6am",
+      "they're building next door on Sunday with power tools",
+      "renovation noise late at night"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -304,9 +424,13 @@
     "division": "Environment, Climate & Forestry",
     "section": "Forestry Operations",
     "yearly_volume": 3679,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A City-owned tree on a street or in a park is dead, dying or should be removed.",
+    "examples": [
+      "The city tree in front of my house is dead",
+      "the maple on the boulevard is dying and needs to come down",
+      "dead tree in the park should be removed"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -314,9 +438,13 @@
     "division": "Solid Waste Management Services",
     "section": "Collections",
     "yearly_volume": 3527,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "Large items (like furniture or mattresses) set out at an apartment or condo building weren't collected by the City truck.",
+    "examples": [
+      "Our apartment building's bulky items weren't collected",
+      "mattresses piled at the condo garbage area for weeks",
+      "the city truck didn't take the old furniture from our building"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -324,9 +452,13 @@
     "division": "Transportation Services",
     "section": "Road Operations",
     "yearly_volume": 3373,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A request about City street furniture such as benches, bike racks, or street-side bins, including asking for new ones or fixing damaged ones.",
+    "examples": [
+      "Can we get a bench at the bus stop",
+      "the bike ring on our street is broken",
+      "please add more bike racks outside the library"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -334,9 +466,13 @@
     "division": "Solid Waste Management Services",
     "section": "Collections",
     "yearly_volume": 3148,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A complaint about how curbside garbage collection was done, like bins left in the road, spills not cleaned up, or items left behind.",
+    "examples": [
+      "The collectors left my bin in the middle of the road",
+      "garbage truck spilled trash all over and left it",
+      "they keep throwing the bins onto my driveway"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -344,9 +480,13 @@
     "division": "Transportation Services",
     "section": "Road Operations",
     "yearly_volume": 2990,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A section of City sidewalk is cracked, broken, lifted or uneven, which can be a tripping hazard.",
+    "examples": [
+      "The sidewalk slab is lifted and people keep tripping",
+      "big crack in the sidewalk outside my house",
+      "broken concrete on the sidewalk near the school"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -354,9 +494,13 @@
     "division": "Transportation Services",
     "section": "Road Operations",
     "yearly_volume": 2908,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A City sidewalk needs cleaning, for example from mud, spills, leaves or other mess.",
+    "examples": [
+      "Sidewalk is covered in mud from the construction site",
+      "something greasy got spilled all over the sidewalk",
+      "the sidewalk is full of rotting leaves and slippery"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -364,9 +508,13 @@
     "division": "Transportation Services",
     "section": "Road Operations",
     "yearly_volume": 2890,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A street drain (catch basin) is clogged or blocked, causing water to pool or flood on the road.",
+    "examples": [
+      "The storm drain is clogged and the street is flooding",
+      "water pooling at the corner because the drain is blocked",
+      "leaves covering the sewer grate and road is a lake"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -374,9 +522,13 @@
     "division": "Solid Waste Management Services",
     "section": "Collections",
     "yearly_volume": 2838,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "You got the wrong bin, a bin was delivered to the wrong address, or you need to return an extra bin.",
+    "examples": [
+      "They delivered the wrong size bin to my house",
+      "we got someone else's bin dropped off",
+      "I have an extra garbage bin I want the city to take back"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -384,9 +536,13 @@
     "division": "Transportation Services",
     "section": "Road Operations",
     "yearly_volume": 2835,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A City sidewalk is icy and slippery and needs salt or sand.",
+    "examples": [
+      "The sidewalk is a sheet of ice",
+      "people are slipping on the icy sidewalk",
+      "please salt the sidewalk on our street"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -394,9 +550,13 @@
     "division": "Municipal Licensing & Standards",
     "section": "Bylaw Enforcement",
     "yearly_volume": 2802,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "Noise from vehicles on the road, like modified loud exhausts, revving engines or loud car stereos while driving.",
+    "examples": [
+      "Cars with loud mufflers racing up and down my street",
+      "motorcycles revving engines all night",
+      "people drive by blasting music from their cars"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -404,9 +564,13 @@
     "division": "Transportation Services",
     "section": "Road Operations",
     "yearly_volume": 2697,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "You're unhappy with how a road-related job was done, for example a repair that was poor, incomplete, or a request that was closed without being fixed.",
+    "examples": [
+      "The pothole repair already fell apart",
+      "they closed my request but nothing was fixed",
+      "the road crew did a terrible job patching our street"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -414,9 +578,13 @@
     "division": "Solid Waste Management Services",
     "section": "Collections",
     "yearly_volume": 2671,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A complaint about the behaviour of garbage collection workers, such as rudeness or unsafe driving.",
+    "examples": [
+      "The garbage truck driver was speeding down our street",
+      "collector yelled at me when I asked a question",
+      "the recycling crew was rude and threw my bin"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -424,9 +592,13 @@
     "division": "Transportation Services",
     "section": "Road Operations",
     "yearly_volume": 2641,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "Part of the road is sinking, dipping or sagging, often around a utility cut or manhole.",
+    "examples": [
+      "The road is sinking around the manhole",
+      "there's a dip forming in the pavement",
+      "part of the street has sunk down a few inches"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -434,9 +606,13 @@
     "division": "Municipal Licensing & Standards",
     "section": "Waste Enforcement",
     "yearly_volume": 2627,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "Someone is putting out garbage on the wrong day, at the wrong time, or in the wrong place.",
+    "examples": [
+      "My neighbour puts garbage out days before pickup",
+      "a store leaves trash bags on the sidewalk every night",
+      "bins left at the curb all week long"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -444,9 +620,13 @@
     "division": "Solid Waste Management Services",
     "section": "Collections",
     "yearly_volume": 2558,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "Yard waste (leaves, branches, garden clippings in paper bags or bundles) was put out but not collected.",
+    "examples": [
+      "My leaf bags weren't picked up",
+      "yard waste is still at the curb",
+      "they left the branches I bundled for collection"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -454,9 +634,13 @@
     "division": "Transportation Services",
     "section": "Road Operations",
     "yearly_volume": 2417,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A complaint about a contractor working on City roads or sidewalks, like a messy site, blocked access, or unsafe work.",
+    "examples": [
+      "The road construction crew blocked my driveway all day",
+      "contractor left the sidewalk dug up with no barriers",
+      "the construction site is a mess and nobody is working"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -464,9 +648,13 @@
     "division": "Municipal Licensing & Standards",
     "section": "Bylaw Enforcement",
     "yearly_volume": 2378,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "Ongoing noise that doesn't fit other categories, like loud machinery, HVAC units, or repeated shouting, that keeps bothering people.",
+    "examples": [
+      "The rooftop AC unit next door hums loudly all night",
+      "a generator has been running for days",
+      "constant banging and yelling from the unit above"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -474,9 +662,13 @@
     "division": "Environment, Climate & Forestry",
     "section": "Forestry Operations",
     "yearly_volume": 2353,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A City tree needs general care or inspection, like checking its health, removing a stump, or fixing a tree guard.",
+    "examples": [
+      "There's an old stump left on the boulevard",
+      "can someone check the city tree, leaves are turning brown",
+      "the tree guard around the street tree is broken"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -484,9 +676,13 @@
     "division": "Solid Waste Management Services",
     "section": "Collections",
     "yearly_volume": 2301,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A public litter bin on a street or in a park is overflowing or hasn't been emptied.",
+    "examples": [
+      "The garbage can at the bus stop is overflowing",
+      "park trash bins haven't been emptied in days",
+      "street bin is full and garbage is blowing everywhere"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -494,9 +690,13 @@
     "division": "Solid Waste Management Services",
     "section": "Collections",
     "yearly_volume": 2251,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "Loose litter is scattered on public sidewalks, boulevards or grassy strips and needs cleanup.",
+    "examples": [
+      "Lots of litter all along the boulevard",
+      "trash scattered across the grass by the sidewalk",
+      "coffee cups and wrappers everywhere on the sidewalk"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -504,9 +704,13 @@
     "division": "Environment, Climate & Forestry",
     "section": "Tree Protection and Plan Review",
     "yearly_volume": 2249,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "Someone has cut down or damaged a protected tree without a permit.",
+    "examples": [
+      "Neighbour cut down a huge tree without a permit",
+      "a contractor is damaging tree roots while digging",
+      "someone chopped the city tree on our street"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -514,9 +718,13 @@
     "division": "Toronto Water",
     "section": "District Ops",
     "yearly_volume": 2232,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "The water shut-off valve box (a small metal cap on your lawn or sidewalk) is damaged, sticking up, sunken or needs checking.",
+    "examples": [
+      "The water valve cap on my lawn is sticking up",
+      "the metal water box near the sidewalk is broken",
+      "can't find the water shut-off box at my property"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -524,9 +732,13 @@
     "division": "Municipal Licensing & Standards",
     "section": "Toronto Animal Services",
     "yearly_volume": 2222,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A dog or other animal is barking, howling or making noise continuously.",
+    "examples": [
+      "Dog next door barks all day while they're at work",
+      "neighbour's dog howls every night",
+      "roosters crowing at 4am in the backyard"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -534,9 +746,13 @@
     "division": "Toronto Water",
     "section": "District Ops",
     "yearly_volume": 2121,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "Water is coming up from the ground or road, which may mean a City watermain has broken.",
+    "examples": [
+      "Water is gushing up out of the road",
+      "there's water bubbling up through the pavement",
+      "the street is flooding and it hasn't rained"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -544,9 +760,13 @@
     "division": "Transportation Services",
     "section": "Road Operations",
     "yearly_volume": 2046,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A snowplow damaged the grass, curb or boulevard area in front of your property.",
+    "examples": [
+      "The plow tore up the grass on my boulevard",
+      "snowplow damaged the curb in front of our house",
+      "the sidewalk plow ripped up my lawn edge"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -554,9 +774,13 @@
     "division": "Transportation Services",
     "section": "Road Operations",
     "yearly_volume": 2022,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A road is icy and needs salting.",
+    "examples": [
+      "Our street is solid ice, please salt it",
+      "cars sliding on the hill, road needs salt",
+      "the road hasn't been salted and it's slippery"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -564,9 +788,13 @@
     "division": "Solid Waste Management Services",
     "section": "Collections",
     "yearly_volume": 1988,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A wheel on your City bin is broken or has fallen off.",
+    "examples": [
+      "The wheel fell off my garbage bin",
+      "my recycling cart has a broken wheel",
+      "green bin wheel cracked and it won't roll"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -574,9 +802,13 @@
     "division": "Toronto Water",
     "section": "District Ops",
     "yearly_volume": 1987,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "Water is leaking from the pipe that brings water to your house, often seen as water pooling near the curb or lawn.",
+    "examples": [
+      "Water keeps leaking near the shut-off valve on my lawn",
+      "there's a wet spot by the curb that never dries",
+      "my water service pipe is leaking outside the house"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -584,9 +816,13 @@
     "division": "Municipal Licensing & Standards",
     "section": "Waste Enforcement",
     "yearly_volume": 1973,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "Posters, flyers or stickers have been put up on City property like poles, utility boxes or bus shelters.",
+    "examples": [
+      "Posters plastered all over the lamp posts",
+      "flyers stapled to every hydro pole on the street",
+      "stickers and ads covering the bus shelter"
+    ],
+    "generated": true,
     "reviewed": false
   },
   {
@@ -594,9 +830,13 @@
     "division": "Municipal Licensing & Standards",
     "section": "Investigation Services",
     "yearly_volume": 1971,
-    "description": "",
-    "examples": [],
-    "generated": false,
+    "description": "A rental unit doesn't have enough heat; landlords must keep units at 21°C from September 15 to June 1.",
+    "examples": [
+      "My apartment has no heat and it's freezing",
+      "landlord won't turn the heating on",
+      "heat in my unit only reaches 16 degrees"
+    ],
+    "generated": true,
     "reviewed": false
   }
 ]
