@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# Secrets
+.env
+
+# Data we don't commit: raw city CSVs (large, re-downloadable) and the
+# vector index (rebuilt with `make index`)
+data/raw/*
+!data/raw/.gitkeep
+data/chroma/
