@@ -11,6 +11,7 @@ pydantic check means bad output can never leak into the rest of the system.
 """
 
 import json
+import os
 import re
 from typing import TypeVar
 
@@ -37,6 +38,10 @@ class LLMClient:
     def __init__(self, provider: str | None = None, model: str | None = None):
         self.provider = (provider or config.LLM_PROVIDER).lower()
         self.model = model or config.LLM_MODEL or config.DEFAULT_MODELS.get(self.provider)
+
+        key_var = {"anthropic": "ANTHROPIC_API_KEY", "openai": "OPENAI_API_KEY"}.get(self.provider)
+        if key_var and not os.getenv(key_var):
+            raise LLMError(f"{key_var} is not set. Add it to .env, or set LLM_PROVIDER=ollama.")
 
         if self.provider == "anthropic":
             import anthropic
