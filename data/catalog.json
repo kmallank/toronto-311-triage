@@ -1,0 +1,602 @@
+[
+  {
+    "request_type": "Residential Bin Lid Damaged",
+    "division": "Solid Waste Management Services",
+    "section": "Collections",
+    "yearly_volume": 24448,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Property Standards and Maintenance Violations",
+    "division": "Municipal Licensing & Standards",
+    "section": "Investigation Services",
+    "yearly_volume": 17079,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Pick up Dead Wildlife",
+    "division": "Municipal Licensing & Standards",
+    "section": "Toronto Animal Services",
+    "yearly_volume": 15513,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Injured - Wildlife",
+    "division": "Municipal Licensing & Standards",
+    "section": "Toronto Animal Services",
+    "yearly_volume": 15192,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "General Pruning",
+    "division": "Environment, Climate & Forestry",
+    "section": "Forestry Operations",
+    "yearly_volume": 12873,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Road Pothole / Road Damage",
+    "division": "Transportation Services",
+    "section": "Road Operations",
+    "yearly_volume": 11304,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Residential Bin Body or Handle Damaged",
+    "division": "Solid Waste Management Services",
+    "section": "Collections",
+    "yearly_volume": 11238,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Sidewalk Snow Clearing Required",
+    "division": "Transportation Services",
+    "section": "Road Operations",
+    "yearly_volume": 10241,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Res / Garbage / Not Picked Up",
+    "division": "Solid Waste Management Services",
+    "section": "Collections",
+    "yearly_volume": 9159,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Residential Furniture / Not Picked Up",
+    "division": "Solid Waste Management Services",
+    "section": "Collections",
+    "yearly_volume": 8634,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Amplified Sound or Instrument Sound",
+    "division": "Municipal Licensing & Standards",
+    "section": "Bylaw Enforcement",
+    "yearly_volume": 8507,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Res / Recycle / Not Picked Up",
+    "division": "Solid Waste Management Services",
+    "section": "Collections",
+    "yearly_volume": 8370,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Tree Emergency Clean-Up",
+    "division": "Environment, Climate & Forestry",
+    "section": "Forestry Operations",
+    "yearly_volume": 8227,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Res / Organic Green Bin / Not Picked Up",
+    "division": "Solid Waste Management Services",
+    "section": "Collections",
+    "yearly_volume": 8008,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Clean up Illegal Dumping on City Road Allowance",
+    "division": "Solid Waste Management Services",
+    "section": "Collections",
+    "yearly_volume": 6970,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Sewer Service Line-Blocked",
+    "division": "Toronto Water",
+    "section": "District Ops",
+    "yearly_volume": 6712,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Road Plowing Request",
+    "division": "Transportation Services",
+    "section": "Road Operations",
+    "yearly_volume": 6435,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Clean up Debris on Road",
+    "division": "Transportation Services",
+    "section": "Road Operations",
+    "yearly_volume": 6426,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Driveway Blocked By Plowed Snowbank",
+    "division": "Transportation Services",
+    "section": "Road Operations",
+    "yearly_volume": 5816,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Hazardous Waste Pick-up",
+    "division": "Solid Waste Management Services",
+    "section": "Collections",
+    "yearly_volume": 5763,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Missing / Damaged Street or Traffic Signs",
+    "division": "Transportation Services",
+    "section": "TMC",
+    "yearly_volume": 5756,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Traffic Signal Repair",
+    "division": "Transportation Services",
+    "section": "TMC",
+    "yearly_volume": 5585,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Zoning Regulations Violations",
+    "division": "Municipal Licensing & Standards",
+    "section": "Investigation Services",
+    "yearly_volume": 5445,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Waste or Illegal Dumping on Private Property",
+    "division": "Municipal Licensing & Standards",
+    "section": "Investigation Services",
+    "yearly_volume": 5154,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Long Grass and Prohibited Plants on Private Property",
+    "division": "Municipal Licensing & Standards",
+    "section": "Investigation Services",
+    "yearly_volume": 5131,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Report an Encroachment on City Property",
+    "division": "Transportation Services",
+    "section": "Right of Way (ROW)",
+    "yearly_volume": 4802,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Residential: Recycle Bin: Missing",
+    "division": "Solid Waste Management Services",
+    "section": "Collections",
+    "yearly_volume": 4777,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Residential: Garbage Bin: Missing",
+    "division": "Solid Waste Management Services",
+    "section": "Collections",
+    "yearly_volume": 4483,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Replace Missing Residential Organic Bin",
+    "division": "Solid Waste Management Services",
+    "section": "Collections",
+    "yearly_volume": 4213,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Construction Noise",
+    "division": "Municipal Licensing & Standards",
+    "section": "Bylaw Enforcement",
+    "yearly_volume": 3780,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Residential or Park Tree Removal",
+    "division": "Environment, Climate & Forestry",
+    "section": "Forestry Operations",
+    "yearly_volume": 3679,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Multi-residential Front End Loaded Oversized Items Not Picked Up",
+    "division": "Solid Waste Management Services",
+    "section": "Collections",
+    "yearly_volume": 3527,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Street Furniture Request",
+    "division": "Transportation Services",
+    "section": "Road Operations",
+    "yearly_volume": 3373,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Curb Day Collection - Complaint - Solid Waste Management",
+    "division": "Solid Waste Management Services",
+    "section": "Collections",
+    "yearly_volume": 3148,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Damaged Concrete Sidewalk",
+    "division": "Transportation Services",
+    "section": "Road Operations",
+    "yearly_volume": 2990,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Sidewalk - Cleaning",
+    "division": "Transportation Services",
+    "section": "Road Operations",
+    "yearly_volume": 2908,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Catch Basin - Blocked / Flooding",
+    "division": "Transportation Services",
+    "section": "Road Operations",
+    "yearly_volume": 2890,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Residential: Bin: Wrong Delivery or Bin Return",
+    "division": "Solid Waste Management Services",
+    "section": "Collections",
+    "yearly_volume": 2838,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Icy Sidewalk Needs Salting",
+    "division": "Transportation Services",
+    "section": "Road Operations",
+    "yearly_volume": 2835,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Moving Motor Vehicle Noise",
+    "division": "Municipal Licensing & Standards",
+    "section": "Bylaw Enforcement",
+    "yearly_volume": 2802,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Outcome of Service - Complaint - Road Operations",
+    "division": "Transportation Services",
+    "section": "Road Operations",
+    "yearly_volume": 2697,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Curb Day Collection Staff - Complaint - Solid Waste Management",
+    "division": "Solid Waste Management Services",
+    "section": "Collections",
+    "yearly_volume": 2671,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Road - Sinking",
+    "division": "Transportation Services",
+    "section": "Road Operations",
+    "yearly_volume": 2641,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Waste Set Out - Wrong Location / Time/ Day",
+    "division": "Municipal Licensing & Standards",
+    "section": "Waste Enforcement",
+    "yearly_volume": 2627,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Residential / Yard Waste / Not Picked Up",
+    "division": "Solid Waste Management Services",
+    "section": "Collections",
+    "yearly_volume": 2558,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Contractor Complaint",
+    "division": "Transportation Services",
+    "section": "Road Operations",
+    "yearly_volume": 2417,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Unreasonable and Persistent Noise",
+    "division": "Municipal Licensing & Standards",
+    "section": "Bylaw Enforcement",
+    "yearly_volume": 2378,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "General Tree Maintenance",
+    "division": "Environment, Climate & Forestry",
+    "section": "Forestry Operations",
+    "yearly_volume": 2353,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Litter / Bin / Overflow or Not Picked Up",
+    "division": "Solid Waste Management Services",
+    "section": "Collections",
+    "yearly_volume": 2301,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Clean up Litter on Sidewalks and Boulevards",
+    "division": "Solid Waste Management Services",
+    "section": "Collections",
+    "yearly_volume": 2251,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Unauthorized Tree Injury or Removal",
+    "division": "Environment, Climate & Forestry",
+    "section": "Tree Protection and Plan Review",
+    "yearly_volume": 2249,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Water Service Line-Check Water Service Box",
+    "division": "Toronto Water",
+    "section": "District Ops",
+    "yearly_volume": 2232,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Animal Noise",
+    "division": "Municipal Licensing & Standards",
+    "section": "Toronto Animal Services",
+    "yearly_volume": 2222,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Watermain-Possible Break",
+    "division": "Toronto Water",
+    "section": "District Ops",
+    "yearly_volume": 2121,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Boulevard Plow Damage",
+    "division": "Transportation Services",
+    "section": "Road Operations",
+    "yearly_volume": 2046,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Road Salting Request",
+    "division": "Transportation Services",
+    "section": "Road Operations",
+    "yearly_volume": 2022,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Residential Bin Wheel Damaged",
+    "division": "Solid Waste Management Services",
+    "section": "Collections",
+    "yearly_volume": 1988,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Water Service Line-Leaking",
+    "division": "Toronto Water",
+    "section": "District Ops",
+    "yearly_volume": 1987,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Postering City Property / Structures",
+    "division": "Municipal Licensing & Standards",
+    "section": "Waste Enforcement",
+    "yearly_volume": 1973,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  },
+  {
+    "request_type": "Adequate Heat",
+    "division": "Municipal Licensing & Standards",
+    "section": "Investigation Services",
+    "yearly_volume": 1971,
+    "description": "",
+    "examples": [],
+    "generated": false,
+    "reviewed": false
+  }
+]
