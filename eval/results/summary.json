@@ -1,0 +1,158 @@
+{
+  "n": 151,
+  "llm": null,
+  "systems": {
+    "keyword_baseline": {
+      "seconds": 0.0,
+      "all": {
+        "n": 151,
+        "top1": 0.55,
+        "top3": 0.768,
+        "top5": 0.815,
+        "division": 0.768
+      },
+      "hazard": {
+        "n": 20,
+        "top1": 0.6,
+        "top3": 0.95,
+        "top5": 0.95,
+        "division": 0.65
+      },
+      "non_english": {
+        "n": 13,
+        "top1": 0.077,
+        "top3": 0.154,
+        "top5": 0.154,
+        "division": 0.231
+      },
+      "top_confusions": [
+        [
+          "Road Plowing Request",
+          "Sidewalk Snow Clearing Required",
+          2
+        ],
+        [
+          "Residential Bin Wheel Damaged",
+          "Residential Bin Body or Handle Damaged",
+          2
+        ],
+        [
+          "Property Standards and Maintenance Violations",
+          "Multi-residential Front End Loaded Oversized Items Not Picked Up",
+          1
+        ],
+        [
+          "Pick up Dead Wildlife",
+          "Residential Bin Lid Damaged",
+          1
+        ],
+        [
+          "Injured - Wildlife",
+          "Road - Sinking",
+          1
+        ],
+        [
+          "Injured - Wildlife",
+          "Pick up Dead Wildlife",
+          1
+        ],
+        [
+          "Injured - Wildlife",
+          "Residential Bin Lid Damaged",
+          1
+        ],
+        [
+          "General Pruning",
+          "Clean up Illegal Dumping on City Road Allowance",
+          1
+        ],
+        [
+          "Road Pothole / Road Damage",
+          "Clean up Debris on Road",
+          1
+        ],
+        [
+          "Road Pothole / Road Damage",
+          "Residential Bin Lid Damaged",
+          1
+        ]
+      ]
+    },
+    "retrieval_only": {
+      "seconds": 4.1,
+      "all": {
+        "n": 151,
+        "top1": 0.695,
+        "top3": 0.874,
+        "top5": 0.907,
+        "division": 0.874
+      },
+      "hazard": {
+        "n": 20,
+        "top1": 0.75,
+        "top3": 0.95,
+        "top5": 0.95,
+        "division": 0.95
+      },
+      "non_english": {
+        "n": 13,
+        "top1": 0.077,
+        "top3": 0.154,
+        "top5": 0.154,
+        "division": 0.385
+      },
+      "top_confusions": [
+        [
+          "Residential Bin Lid Damaged",
+          "Injured - Wildlife",
+          1
+        ],
+        [
+          "Property Standards and Maintenance Violations",
+          "Damaged Concrete Sidewalk",
+          1
+        ],
+        [
+          "Pick up Dead Wildlife",
+          "Construction Noise",
+          1
+        ],
+        [
+          "Injured - Wildlife",
+          "Pick up Dead Wildlife",
+          1
+        ],
+        [
+          "General Pruning",
+          "Tree Emergency Clean-Up",
+          1
+        ],
+        [
+          "Road Pothole / Road Damage",
+          "Zoning Regulations Violations",
+          1
+        ],
+        [
+          "Sidewalk Snow Clearing Required",
+          "Waste Set Out - Wrong Location / Time/ Day",
+          1
+        ],
+        [
+          "Res / Garbage / Not Picked Up",
+          "Icy Sidewalk Needs Salting",
+          1
+        ],
+        [
+          "Res / Recycle / Not Picked Up",
+          "Curb Day Collection - Complaint - Solid Waste Management",
+          1
+        ],
+        [
+          "Clean up Illegal Dumping on City Road Allowance",
+          "Residential Furniture / Not Picked Up",
+          1
+        ]
+      ]
+    }
+  }
+}
