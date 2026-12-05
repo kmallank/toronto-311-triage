@@ -7,8 +7,8 @@ LLM: `ollama:llama3.1:8b`
 | system | top-1 | top-3 | top-5 | division | English top-1 | hazard top-1 | non-English top-1 | non-English top-5 | time (s) |
 |---|---|---|---|---|---|---|---|---|---|
 | keyword_baseline | 55.0% | 76.8% | 81.5% | 76.8% | 59.4% | 60.0% (n=20) | 7.7% (n=13) | 15.4% | 0.0 |
-| retrieval_only | 71.5% | 92.1% | 96.0% | 90.7% | 73.9% | 70.0% (n=20) | 46.2% (n=13) | 84.6% | 7.8 |
-| rag_agent | 82.8% | 95.4% | 96.0% | 94.7% | 83.3% | 95.0% (n=20) | 76.9% (n=13) | 84.6% | 2237.4 |
+| retrieval_only | 71.5% | 92.1% | 96.0% | 90.7% | 73.9% | 70.0% (n=20) | 46.2% (n=13) | 84.6% | 6.5 |
+| rag_agent | 85.4% | 96.0% | 96.0% | 95.4% | 86.2% | 95.0% (n=20) | 76.9% (n=13) | 84.6% | 1923.1 |
 
 ## Most common mistakes: keyword_baseline
 
@@ -53,14 +53,14 @@ LLM: `ollama:llama3.1:8b`
 | Long Grass and Prohibited Plants on Private Property | Res / Garbage / Not Picked Up | 1 |
 | Residential: Recycle Bin: Missing | Res / Recycle / Not Picked Up | 1 |
 | Residential: Garbage Bin: Missing | Res / Garbage / Not Picked Up | 1 |
-| Curb Day Collection - Complaint - Solid Waste Management | Res / Recycle / Not Picked Up | 1 |
+| Sidewalk - Cleaning | Icy Sidewalk Needs Salting | 1 |
 
 ### Confidence check: rag_agent
 
 | confidence | n | top-1 |
 |---|---|---|
-| 0.9 | 94 | 97.9% |
-| 0.7 | 32 | 71.9% |
-| 0.4 | 25 | 40.0% |
+| 0.9 | 97 | 97.9% |
+| 0.7 | 30 | 76.7% |
+| 0.4 | 24 | 45.8% |
 
-Clarifying questions asked (confidence < 0.6): 25 of 151. They cover 15 of the agent's 26 mistakes.
+Clarifying questions asked (confidence < 0.6): 24 of 151. They cover 13 of the agent's 22 mistakes.
