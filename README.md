@@ -82,23 +82,32 @@ accuracy (whether the complaint reached the right department), plus the same
 split by hazard and non-English subsets, and the most common confusions.
 Results go to `eval/results/`.
 
-Results so far (no LLM run yet: see the note below):
+Results (151 complaints, LLM = `llama3.1:8b` via Ollama, run locally on CPU):
 
-| system | top-1 | top-3 | top-5 | division | hazard top-1 | non-English top-1 |
+| system | top-1 | top-3 | top-5 | right division | hazard top-1 | non-English top-1 |
 |---|---|---|---|---|---|---|
 | keyword baseline | 55.0% | 76.8% | 81.5% | 76.8% | 60.0% | 7.7% |
 | retrieval only | 69.5% | 87.4% | 90.7% | 87.4% | 75.0% | 7.7% |
-| RAG agent | *run `make eval` with an API key* | | | | | |
+| **RAG agent** | **80.1%** | **90.7%** | 90.7% | **91.4%** | 75.0% | 15.4% |
 
 Takeaways:
-- Embedding retrieval beats keyword matching by ~15 points top-1.
-- Retrieval top-5 (90.7%) is the **ceiling** for the agent, because the LLM can only
-  pick from those 5 candidates.
-- **Non-English is broken at the retrieval step.** For 11 of 13 non-English
-  complaints, the right type isn't even in the top 5, because `all-MiniLM-L6-v2`
-  is English-only. Fix candidates: a multilingual embedder
-  (`paraphrase-multilingual-MiniLM-L12-v2`), or have the LLM translate/rewrite
-  the complaint before retrieval.
+- **RAG beats keyword matching by 25 points top-1** (55% → 80%), and beats retrieval
+  alone by ~11 points: the LLM reads the whole complaint and fixes ranking mistakes.
+- **Retrieval is now the bottleneck.** The agent can only choose from the top-5
+  candidates (90.7% contain the right answer); when the right answer is there, it
+  picks it ~88% of the time.
+- **Non-English fails at retrieval.** `all-MiniLM-L6-v2` is English-only, so the
+  right type was in the top 5 for just 2 of 13 non-English complaints, and the agent
+  got exactly those 2. Next step: a multilingual embedder, or translate before retrieval.
+- **Hazards are not solved by routing.** 75% top-1 on polite-but-dangerous complaints,
+  the same as retrieval. This motivates a dedicated safety agent in Phase 2.
+- **The model's confidence is uncalibrated.** It reported ≥ 0.6 on all 151 complaints,
+  including the 30 it got wrong, so it never asked a clarifying question. Self-reported
+  confidence from an 8B model isn't usable as-is; Phase 2 will try deriving confidence
+  from retrieval scores or agreement between signals.
+- Most common agent mistake: *Water Service Line-Leaking* vs *Watermain-Possible Break*,
+  which are genuinely similar types in the same division.
+- Speed: ~13 s per complaint on a laptop CPU (about 32 min for the full set).
 
 > The catalogue descriptions/examples and the eval complaints are **LLM-generated**
 > (`generated: true, reviewed: false` in the catalogue) and need a human review pass.
