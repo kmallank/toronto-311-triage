@@ -107,6 +107,7 @@ def confidence_report(complaints, preds) -> dict:
 
 SUBSETS = {
     "all": lambda c: True,
+    "english": lambda c: c["lang"] == "en",
     "hazard": lambda c: c["hazard"],
     "non_english": lambda c: c["lang"] != "en",
 }
@@ -131,7 +132,7 @@ def main() -> None:
         systems["rag_agent"] = lambda: run_agent(complaints)
 
     RESULTS_DIR.mkdir(exist_ok=True)
-    summary = {"n": len(complaints), "llm": None if args.no_llm else f"{config.LLM_PROVIDER}:{config.LLM_MODEL}",
+    summary = {"n": len(complaints), "embed_model": config.EMBED_MODEL, "llm": None if args.no_llm else f"{config.LLM_PROVIDER}:{config.LLM_MODEL}",
                "systems": {}}
 
     for name, run in systems.items():
@@ -163,16 +164,18 @@ def main() -> None:
 
 
 def to_markdown(summary: dict) -> str:
-    lines = [f"# Routing accuracy ({summary['n']} complaints)", ""]
+    lines = [f"# Routing accuracy ({summary['n']} complaints)", "",
+             f"Embedding model: `{summary['embed_model']}`", ""]
     if summary["llm"]:
         lines += [f"LLM: `{summary['llm']}`", ""]
-    lines += ["| system | top-1 | top-3 | top-5 | division | hazard top-1 | non-English top-1 | time (s) |",
-              "|---|---|---|---|---|---|---|---|"]
+    lines += ["| system | top-1 | top-3 | top-5 | division | English top-1 | hazard top-1 | non-English top-1 | non-English top-5 | time (s) |",
+              "|---|---|---|---|---|---|---|---|---|---|"]
     for name, r in summary["systems"].items():
         lines.append(f"| {name} | {r['all']['top1']:.1%} | {r['all']['top3']:.1%} | "
-                     f"{r['all']['top5']:.1%} | {r['all']['division']:.1%} | "
+                     f"{r['all']['top5']:.1%} | {r['all']['division']:.1%} | {r['english']['top1']:.1%} | "
                      f"{r['hazard']['top1']:.1%} (n={r['hazard']['n']}) | "
-                     f"{r['non_english']['top1']:.1%} (n={r['non_english']['n']}) | {r['seconds']} |")
+                     f"{r['non_english']['top1']:.1%} (n={r['non_english']['n']}) | "
+                     f"{r['non_english']['top5']:.1%} | {r['seconds']} |")
     for name, r in summary["systems"].items():
         lines += ["", f"## Most common mistakes: {name}", "", "| true type | predicted | count |", "|---|---|---|"]
         lines += [f"| {t} | {p} | {n} |" for t, p, n in r["top_confusions"]]

@@ -15,7 +15,9 @@ CATALOG_PATH = DATA_DIR / "catalog.json"
 CHROMA_DIR = DATA_DIR / "chroma"
 COLLECTION_NAME = "request_types"
 
-EMBED_MODEL = os.getenv("EMBED_MODEL", "sentence-transformers/all-MiniLM-L6-v2")
+# Multilingual: Phase 1's English-only all-MiniLM-L6-v2 missed most non-English
+# complaints. If you change this, rebuild the index (python -m triage.build_index).
+EMBED_MODEL = os.getenv("EMBED_MODEL", "intfloat/multilingual-e5-small")
 
 LLM_PROVIDER = os.getenv("LLM_PROVIDER", "anthropic").lower()
 DEFAULT_MODELS = {
