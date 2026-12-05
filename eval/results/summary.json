@@ -1,5 +1,6 @@
 {
   "n": 151,
+  "embed_model": "intfloat/multilingual-e5-small",
   "llm": "ollama:llama3.1:8b",
   "systems": {
     "keyword_baseline": {
@@ -10,6 +11,13 @@
         "top3": 0.768,
         "top5": 0.815,
         "division": 0.768
+      },
+      "english": {
+        "n": 138,
+        "top1": 0.594,
+        "top3": 0.826,
+        "top5": 0.877,
+        "division": 0.819
       },
       "hazard": {
         "n": 20,
@@ -79,133 +87,59 @@
       ]
     },
     "retrieval_only": {
-      "seconds": 3.6,
+      "seconds": 7.1,
       "all": {
         "n": 151,
-        "top1": 0.695,
-        "top3": 0.874,
-        "top5": 0.907,
-        "division": 0.874
+        "top1": 0.715,
+        "top3": 0.921,
+        "top5": 0.96,
+        "division": 0.907
+      },
+      "english": {
+        "n": 138,
+        "top1": 0.739,
+        "top3": 0.928,
+        "top5": 0.971,
+        "division": 0.913
       },
       "hazard": {
         "n": 20,
-        "top1": 0.75,
+        "top1": 0.7,
         "top3": 0.95,
-        "top5": 0.95,
-        "division": 0.95
+        "top5": 1.0,
+        "division": 0.8
       },
       "non_english": {
         "n": 13,
-        "top1": 0.077,
-        "top3": 0.154,
-        "top5": 0.154,
-        "division": 0.385
+        "top1": 0.462,
+        "top3": 0.846,
+        "top5": 0.846,
+        "division": 0.846
       },
       "top_confusions": [
-        [
-          "Residential Bin Lid Damaged",
-          "Injured - Wildlife",
-          1
-        ],
-        [
-          "Property Standards and Maintenance Violations",
-          "Damaged Concrete Sidewalk",
-          1
-        ],
-        [
-          "Pick up Dead Wildlife",
-          "Construction Noise",
-          1
-        ],
-        [
-          "Injured - Wildlife",
-          "Pick up Dead Wildlife",
-          1
-        ],
         [
           "General Pruning",
           "Tree Emergency Clean-Up",
-          1
-        ],
-        [
-          "Road Pothole / Road Damage",
-          "Zoning Regulations Violations",
-          1
-        ],
-        [
-          "Sidewalk Snow Clearing Required",
-          "Waste Set Out - Wrong Location / Time/ Day",
-          1
-        ],
-        [
-          "Res / Garbage / Not Picked Up",
-          "Icy Sidewalk Needs Salting",
-          1
-        ],
-        [
-          "Res / Recycle / Not Picked Up",
-          "Curb Day Collection - Complaint - Solid Waste Management",
-          1
-        ],
-        [
-          "Clean up Illegal Dumping on City Road Allowance",
-          "Residential Furniture / Not Picked Up",
-          1
-        ]
-      ]
-    },
-    "rag_agent": {
-      "seconds": 1942.3,
-      "all": {
-        "n": 151,
-        "top1": 0.801,
-        "top3": 0.907,
-        "top5": 0.907,
-        "division": 0.914
-      },
-      "hazard": {
-        "n": 20,
-        "top1": 0.75,
-        "top3": 0.95,
-        "top5": 0.95,
-        "division": 0.9
-      },
-      "non_english": {
-        "n": 13,
-        "top1": 0.154,
-        "top3": 0.154,
-        "top5": 0.154,
-        "division": 0.462
-      },
-      "top_confusions": [
-        [
-          "Water Service Line-Leaking",
-          "Watermain-Possible Break",
           2
         ],
         [
-          "Residential Bin Lid Damaged",
-          "Res / Garbage / Not Picked Up",
-          1
+          "Residential or Park Tree Removal",
+          "Tree Emergency Clean-Up",
+          2
         ],
         [
           "Property Standards and Maintenance Violations",
-          "Sewer Service Line-Blocked",
+          "Residential Bin Wheel Damaged",
           1
         ],
         [
           "Pick up Dead Wildlife",
-          "Report an Encroachment on City Property",
-          1
-        ],
-        [
           "Injured - Wildlife",
-          "Pick up Dead Wildlife",
           1
         ],
         [
           "Road Pothole / Road Damage",
-          "Street Furniture Request",
+          "Driveway Blocked By Plowed Snowbank",
           1
         ],
         [
@@ -215,24 +149,112 @@
         ],
         [
           "Sidewalk Snow Clearing Required",
-          "Road Salting Request",
+          "Unreasonable and Persistent Noise",
           1
         ],
         [
+          "Amplified Sound or Instrument Sound",
+          "Construction Noise",
+          1
+        ],
+        [
+          "Res / Organic Green Bin / Not Picked Up",
           "Res / Garbage / Not Picked Up",
-          "Clean up Litter on Sidewalks and Boulevards",
           1
         ],
         [
-          "Sewer Service Line-Blocked",
           "Clean up Illegal Dumping on City Road Allowance",
+          "Multi-residential Front End Loaded Oversized Items Not Picked Up",
+          1
+        ]
+      ]
+    },
+    "rag_agent": {
+      "seconds": 1922.0,
+      "all": {
+        "n": 151,
+        "top1": 0.854,
+        "top3": 0.96,
+        "top5": 0.96,
+        "division": 0.954
+      },
+      "english": {
+        "n": 138,
+        "top1": 0.862,
+        "top3": 0.971,
+        "top5": 0.971,
+        "division": 0.964
+      },
+      "hazard": {
+        "n": 20,
+        "top1": 0.95,
+        "top3": 1.0,
+        "top5": 1.0,
+        "division": 1.0
+      },
+      "non_english": {
+        "n": 13,
+        "top1": 0.769,
+        "top3": 0.846,
+        "top5": 0.846,
+        "division": 0.846
+      },
+      "top_confusions": [
+        [
+          "Water Service Line-Leaking",
+          "Watermain-Possible Break",
+          3
+        ],
+        [
+          "Waste or Illegal Dumping on Private Property",
+          "Clean up Illegal Dumping on City Road Allowance",
+          2
+        ],
+        [
+          "Animal Noise",
+          "Unreasonable and Persistent Noise",
+          2
+        ],
+        [
+          "Injured - Wildlife",
+          "Pick up Dead Wildlife",
+          1
+        ],
+        [
+          "Sidewalk Snow Clearing Required",
+          "Pick up Dead Wildlife",
+          1
+        ],
+        [
+          "Zoning Regulations Violations",
+          "Report an Encroachment on City Property",
+          1
+        ],
+        [
+          "Long Grass and Prohibited Plants on Private Property",
+          "Res / Garbage / Not Picked Up",
+          1
+        ],
+        [
+          "Residential: Recycle Bin: Missing",
+          "Res / Recycle / Not Picked Up",
+          1
+        ],
+        [
+          "Residential: Garbage Bin: Missing",
+          "Res / Garbage / Not Picked Up",
+          1
+        ],
+        [
+          "Sidewalk - Cleaning",
+          "Icy Sidewalk Needs Salting",
           1
         ]
       ],
       "confidence": {
         "confident": {
           "n": 151,
-          "top1": 0.801
+          "top1": 0.854
         },
         "unsure": {
           "n": 0,

@@ -1,12 +1,14 @@
 # Routing accuracy (151 complaints)
 
+Embedding model: `intfloat/multilingual-e5-small`
+
 LLM: `ollama:llama3.1:8b`
 
-| system | top-1 | top-3 | top-5 | division | hazard top-1 | non-English top-1 | time (s) |
-|---|---|---|---|---|---|---|---|
-| keyword_baseline | 55.0% | 76.8% | 81.5% | 76.8% | 60.0% (n=20) | 7.7% (n=13) | 0.0 |
-| retrieval_only | 69.5% | 87.4% | 90.7% | 87.4% | 75.0% (n=20) | 7.7% (n=13) | 3.6 |
-| rag_agent | 80.1% | 90.7% | 90.7% | 91.4% | 75.0% (n=20) | 15.4% (n=13) | 1942.3 |
+| system | top-1 | top-3 | top-5 | division | English top-1 | hazard top-1 | non-English top-1 | non-English top-5 | time (s) |
+|---|---|---|---|---|---|---|---|---|---|
+| keyword_baseline | 55.0% | 76.8% | 81.5% | 76.8% | 59.4% | 60.0% (n=20) | 7.7% (n=13) | 15.4% | 0.0 |
+| retrieval_only | 71.5% | 92.1% | 96.0% | 90.7% | 73.9% | 70.0% (n=20) | 46.2% (n=13) | 84.6% | 7.1 |
+| rag_agent | 85.4% | 96.0% | 96.0% | 95.4% | 86.2% | 95.0% (n=20) | 76.9% (n=13) | 84.6% | 1922.0 |
 
 ## Most common mistakes: keyword_baseline
 
@@ -27,30 +29,30 @@ LLM: `ollama:llama3.1:8b`
 
 | true type | predicted | count |
 |---|---|---|
-| Residential Bin Lid Damaged | Injured - Wildlife | 1 |
-| Property Standards and Maintenance Violations | Damaged Concrete Sidewalk | 1 |
-| Pick up Dead Wildlife | Construction Noise | 1 |
-| Injured - Wildlife | Pick up Dead Wildlife | 1 |
-| General Pruning | Tree Emergency Clean-Up | 1 |
-| Road Pothole / Road Damage | Zoning Regulations Violations | 1 |
-| Sidewalk Snow Clearing Required | Waste Set Out - Wrong Location / Time/ Day | 1 |
-| Res / Garbage / Not Picked Up | Icy Sidewalk Needs Salting | 1 |
-| Res / Recycle / Not Picked Up | Curb Day Collection - Complaint - Solid Waste Management | 1 |
-| Clean up Illegal Dumping on City Road Allowance | Residential Furniture / Not Picked Up | 1 |
+| General Pruning | Tree Emergency Clean-Up | 2 |
+| Residential or Park Tree Removal | Tree Emergency Clean-Up | 2 |
+| Property Standards and Maintenance Violations | Residential Bin Wheel Damaged | 1 |
+| Pick up Dead Wildlife | Injured - Wildlife | 1 |
+| Road Pothole / Road Damage | Driveway Blocked By Plowed Snowbank | 1 |
+| Road Pothole / Road Damage | Clean up Debris on Road | 1 |
+| Sidewalk Snow Clearing Required | Unreasonable and Persistent Noise | 1 |
+| Amplified Sound or Instrument Sound | Construction Noise | 1 |
+| Res / Organic Green Bin / Not Picked Up | Res / Garbage / Not Picked Up | 1 |
+| Clean up Illegal Dumping on City Road Allowance | Multi-residential Front End Loaded Oversized Items Not Picked Up | 1 |
 
 ## Most common mistakes: rag_agent
 
 | true type | predicted | count |
 |---|---|---|
-| Water Service Line-Leaking | Watermain-Possible Break | 2 |
-| Residential Bin Lid Damaged | Res / Garbage / Not Picked Up | 1 |
-| Property Standards and Maintenance Violations | Sewer Service Line-Blocked | 1 |
-| Pick up Dead Wildlife | Report an Encroachment on City Property | 1 |
+| Water Service Line-Leaking | Watermain-Possible Break | 3 |
+| Waste or Illegal Dumping on Private Property | Clean up Illegal Dumping on City Road Allowance | 2 |
+| Animal Noise | Unreasonable and Persistent Noise | 2 |
 | Injured - Wildlife | Pick up Dead Wildlife | 1 |
-| Road Pothole / Road Damage | Street Furniture Request | 1 |
-| Road Pothole / Road Damage | Clean up Debris on Road | 1 |
-| Sidewalk Snow Clearing Required | Road Salting Request | 1 |
-| Res / Garbage / Not Picked Up | Clean up Litter on Sidewalks and Boulevards | 1 |
-| Sewer Service Line-Blocked | Clean up Illegal Dumping on City Road Allowance | 1 |
+| Sidewalk Snow Clearing Required | Pick up Dead Wildlife | 1 |
+| Zoning Regulations Violations | Report an Encroachment on City Property | 1 |
+| Long Grass and Prohibited Plants on Private Property | Res / Garbage / Not Picked Up | 1 |
+| Residential: Recycle Bin: Missing | Res / Recycle / Not Picked Up | 1 |
+| Residential: Garbage Bin: Missing | Res / Garbage / Not Picked Up | 1 |
+| Sidewalk - Cleaning | Icy Sidewalk Needs Salting | 1 |
 
-Confidence check (threshold 0.6): confident n=151 top-1=80.1%, unsure n=0 top-1=0.0%
+Confidence check (threshold 0.6): confident n=151 top-1=85.4%, unsure n=0 top-1=0.0%
