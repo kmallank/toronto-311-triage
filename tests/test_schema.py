@@ -34,7 +34,8 @@ class FakeLLM(LLMClient):
 
 
 def reply(**kw) -> str:
-    base = {"choice": 1, "confidence": 0.9, "reason": "pothole mentioned", "clarifying_question": None}
+    base = {"choice": 1, "confidence": 0.9, "reason": "pothole mentioned",
+            "clarifying_question": "Is it a hole or a dip in the road?"}
     return json.dumps({**base, **kw})
 
 
@@ -91,14 +92,27 @@ def test_agent_falls_back_to_retrieval_when_llm_keeps_failing():
     assert r.confidence == 0.0 and r.clarifying_question
 
 
-def test_low_confidence_reply_without_question_is_retried():
-    llm = FakeLLM(reply(confidence=0.3), reply(confidence=0.3, clarifying_question="Is it a hole or a dip?"))
-    r = classify("something wrong with road", llm=llm, retriever=fake_retriever)
-    assert llm.calls == 2
-    assert r.clarifying_question == "Is it a hole or a dip?"
+# --- evidence-based confidence -----------------------------------------------------
 
-
-def test_high_confidence_drops_question():
-    r = classify("pothole", llm=FakeLLM(reply(confidence=0.95, clarifying_question="?")),
-                 retriever=fake_retriever)
+def test_agreeing_with_retrieval_gives_high_confidence_and_no_question():
+    r = classify("pothole", llm=FakeLLM(reply(choice=1, confidence=0.3)), retriever=fake_retriever)
+    assert r.confidence == 0.9          # computed, not the LLM's 0.3
+    assert r.llm_confidence == 0.3      # but still recorded
     assert r.clarifying_question is None
+
+
+def test_picking_second_candidate_gives_medium_confidence():
+    r = classify("pothole", llm=FakeLLM(reply(choice=2)), retriever=fake_retriever)
+    assert r.confidence == 0.7
+    assert r.clarifying_question is None
+
+
+def test_overruling_retrieval_by_far_triggers_llm_question():
+    r = classify("pothole", llm=FakeLLM(reply(choice=4, confidence=1.0)), retriever=fake_retriever)
+    assert r.confidence == 0.4          # LLM said 1.0, evidence says unsure
+    assert r.clarifying_question == "Is it a hole or a dip in the road?"
+
+
+def test_missing_llm_question_gets_template_fallback():
+    r = classify("pothole", llm=FakeLLM(reply(choice=5, clarifying_question="")), retriever=fake_retriever)
+    assert "Road Pothole / Road Damage" in r.clarifying_question

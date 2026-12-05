@@ -62,6 +62,7 @@ def run_agent(complaints):
         out.append({
             "ranked": [r.request_type] + rest,
             "confidence": r.confidence,
+            "llm_confidence": r.llm_confidence,
             "clarifying_question": r.clarifying_question,
             "reason": r.reason,
         })
@@ -95,14 +96,24 @@ def top_confusions(complaints, preds, n=10) -> list[tuple[str, str, int]]:
 
 
 def confidence_report(complaints, preds) -> dict:
-    """Accuracy above vs below the clarify threshold: does confidence mean anything?"""
-    report = {}
-    for name, keep in [("confident", lambda p: p["confidence"] >= config.CLARIFY_THRESHOLD),
-                       ("unsure", lambda p: p["confidence"] < config.CLARIFY_THRESHOLD)]:
-        pairs = [(c, p) for c, p in zip(complaints, preds) if keep(p)]
-        acc = sum(c["request_type"] == p["ranked"][0] for c, p in pairs) / len(pairs) if pairs else 0
-        report[name] = {"n": len(pairs), "top1": round(acc, 3)}
-    return report
+    """Is confidence meaningful? A useful score has higher accuracy at higher
+    levels, and the clarifying questions it triggers land on the mistakes."""
+    levels = {}
+    for c, p in zip(complaints, preds):
+        level = levels.setdefault(str(p["confidence"]), {"n": 0, "correct": 0})
+        level["n"] += 1
+        level["correct"] += c["request_type"] == p["ranked"][0]
+    for level in levels.values():
+        level["top1"] = round(level.pop("correct") / level["n"], 3)
+
+    asked = [(c, p) for c, p in zip(complaints, preds) if p["confidence"] < config.CLARIFY_THRESHOLD]
+    errors = sum(c["request_type"] != p["ranked"][0] for c, p in zip(complaints, preds))
+    return {
+        "by_level": dict(sorted(levels.items(), reverse=True)),
+        "questions_asked": len(asked),
+        "errors_total": errors,
+        "errors_caught_by_question": sum(c["request_type"] != p["ranked"][0] for c, p in asked),
+    }
 
 
 SUBSETS = {
@@ -181,9 +192,11 @@ def to_markdown(summary: dict) -> str:
         lines += [f"| {t} | {p} | {n} |" for t, p, n in r["top_confusions"]]
         if "confidence" in r:
             conf = r["confidence"]
-            lines += ["", f"Confidence check (threshold {config.CLARIFY_THRESHOLD}): "
-                          f"confident n={conf['confident']['n']} top-1={conf['confident']['top1']:.1%}, "
-                          f"unsure n={conf['unsure']['n']} top-1={conf['unsure']['top1']:.1%}"]
+            lines += ["", f"### Confidence check: {name}", "", "| confidence | n | top-1 |", "|---|---|---|"]
+            lines += [f"| {lvl} | {v['n']} | {v['top1']:.1%} |" for lvl, v in conf["by_level"].items()]
+            lines += ["", f"Clarifying questions asked (confidence < {config.CLARIFY_THRESHOLD}): "
+                          f"{conf['questions_asked']} of {summary['n']}. They cover "
+                          f"{conf['errors_caught_by_question']} of the agent's {conf['errors_total']} mistakes."]
     return "\n".join(lines) + "\n"
 
 
