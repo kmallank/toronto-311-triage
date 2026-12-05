@@ -87,7 +87,7 @@
       ]
     },
     "retrieval_only": {
-      "seconds": 7.1,
+      "seconds": 7.8,
       "all": {
         "n": 151,
         "top1": 0.715,
@@ -170,20 +170,20 @@
       ]
     },
     "rag_agent": {
-      "seconds": 1922.0,
+      "seconds": 2237.4,
       "all": {
         "n": 151,
-        "top1": 0.854,
-        "top3": 0.96,
+        "top1": 0.828,
+        "top3": 0.954,
         "top5": 0.96,
-        "division": 0.954
+        "division": 0.947
       },
       "english": {
         "n": 138,
-        "top1": 0.862,
-        "top3": 0.971,
+        "top1": 0.833,
+        "top3": 0.964,
         "top5": 0.971,
-        "division": 0.964
+        "division": 0.957
       },
       "hazard": {
         "n": 20,
@@ -246,20 +246,29 @@
           1
         ],
         [
-          "Sidewalk - Cleaning",
-          "Icy Sidewalk Needs Salting",
+          "Curb Day Collection - Complaint - Solid Waste Management",
+          "Res / Recycle / Not Picked Up",
           1
         ]
       ],
       "confidence": {
-        "confident": {
-          "n": 151,
-          "top1": 0.854
+        "by_level": {
+          "0.9": {
+            "n": 94,
+            "top1": 0.979
+          },
+          "0.7": {
+            "n": 32,
+            "top1": 0.719
+          },
+          "0.4": {
+            "n": 25,
+            "top1": 0.4
+          }
         },
-        "unsure": {
-          "n": 0,
-          "top1": 0
-        }
+        "questions_asked": 25,
+        "errors_total": 26,
+        "errors_caught_by_question": 15
       }
     }
   }
