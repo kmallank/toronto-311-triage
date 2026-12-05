@@ -1,6 +1,6 @@
 {
   "n": 151,
-  "llm": null,
+  "llm": "ollama:llama3.1:8b",
   "systems": {
     "keyword_baseline": {
       "seconds": 0.0,
@@ -79,7 +79,7 @@
       ]
     },
     "retrieval_only": {
-      "seconds": 4.1,
+      "seconds": 3.6,
       "all": {
         "n": 151,
         "top1": 0.695,
@@ -153,6 +153,92 @@
           1
         ]
       ]
+    },
+    "rag_agent": {
+      "seconds": 1942.3,
+      "all": {
+        "n": 151,
+        "top1": 0.801,
+        "top3": 0.907,
+        "top5": 0.907,
+        "division": 0.914
+      },
+      "hazard": {
+        "n": 20,
+        "top1": 0.75,
+        "top3": 0.95,
+        "top5": 0.95,
+        "division": 0.9
+      },
+      "non_english": {
+        "n": 13,
+        "top1": 0.154,
+        "top3": 0.154,
+        "top5": 0.154,
+        "division": 0.462
+      },
+      "top_confusions": [
+        [
+          "Water Service Line-Leaking",
+          "Watermain-Possible Break",
+          2
+        ],
+        [
+          "Residential Bin Lid Damaged",
+          "Res / Garbage / Not Picked Up",
+          1
+        ],
+        [
+          "Property Standards and Maintenance Violations",
+          "Sewer Service Line-Blocked",
+          1
+        ],
+        [
+          "Pick up Dead Wildlife",
+          "Report an Encroachment on City Property",
+          1
+        ],
+        [
+          "Injured - Wildlife",
+          "Pick up Dead Wildlife",
+          1
+        ],
+        [
+          "Road Pothole / Road Damage",
+          "Street Furniture Request",
+          1
+        ],
+        [
+          "Road Pothole / Road Damage",
+          "Clean up Debris on Road",
+          1
+        ],
+        [
+          "Sidewalk Snow Clearing Required",
+          "Road Salting Request",
+          1
+        ],
+        [
+          "Res / Garbage / Not Picked Up",
+          "Clean up Litter on Sidewalks and Boulevards",
+          1
+        ],
+        [
+          "Sewer Service Line-Blocked",
+          "Clean up Illegal Dumping on City Road Allowance",
+          1
+        ]
+      ],
+      "confidence": {
+        "confident": {
+          "n": 151,
+          "top1": 0.801
+        },
+        "unsure": {
+          "n": 0,
+          "top1": 0
+        }
+      }
     }
   }
 }
