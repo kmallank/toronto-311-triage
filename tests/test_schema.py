@@ -27,16 +27,23 @@ class FakeLLM(LLMClient):
     def __init__(self, *replies):
         self.replies = list(replies)
         self.calls = 0
+        self.prompts = []
 
     def complete(self, system, user, max_tokens=500):
         self.calls += 1
+        self.prompts.append(user)
         return self.replies.pop(0)
 
 
 def reply(**kw) -> str:
-    base = {"choice": 1, "confidence": 0.9, "reason": "pothole mentioned",
-            "clarifying_question": "Is it a hole or a dip in the road?"}
+    """A classifier reply."""
+    base = {"choice": 1, "confidence": 0.9, "reason": "pothole mentioned", "clarifying_question": None}
     return json.dumps({**base, **kw})
+
+
+def question(text="Is it a hole, or has the road sunk down?") -> str:
+    """A question-writer reply."""
+    return json.dumps({"question": text})
 
 
 # --- schema --------------------------------------------------------------------
@@ -92,27 +99,45 @@ def test_agent_falls_back_to_retrieval_when_llm_keeps_failing():
     assert r.confidence == 0.0 and r.clarifying_question
 
 
-# --- evidence-based confidence -----------------------------------------------------
+# --- evidence-based confidence + the ask_question branch ---------------------------
 
 def test_agreeing_with_retrieval_gives_high_confidence_and_no_question():
-    r = classify("pothole", llm=FakeLLM(reply(choice=1, confidence=0.3)), retriever=fake_retriever)
+    llm = FakeLLM(reply(choice=1, confidence=0.3))
+    r = classify("pothole", llm=llm, retriever=fake_retriever)
     assert r.confidence == 0.9          # computed, not the LLM's 0.3
     assert r.llm_confidence == 0.3      # but still recorded
     assert r.clarifying_question is None
+    assert llm.calls == 1               # confident -> graph skips ask_question
 
 
 def test_picking_second_candidate_gives_medium_confidence():
-    r = classify("pothole", llm=FakeLLM(reply(choice=2)), retriever=fake_retriever)
+    llm = FakeLLM(reply(choice=2))
+    r = classify("pothole", llm=llm, retriever=fake_retriever)
     assert r.confidence == 0.7
     assert r.clarifying_question is None
+    assert llm.calls == 1
 
 
-def test_overruling_retrieval_by_far_triggers_llm_question():
-    r = classify("pothole", llm=FakeLLM(reply(choice=4, confidence=1.0)), retriever=fake_retriever)
+def test_overruling_retrieval_by_far_routes_to_ask_question():
+    llm = FakeLLM(reply(choice=4, confidence=1.0), question())
+    r = classify("pothole", llm=llm, retriever=fake_retriever)
     assert r.confidence == 0.4          # LLM said 1.0, evidence says unsure
-    assert r.clarifying_question == "Is it a hole or a dip in the road?"
+    assert r.request_type == "Damaged Concrete Sidewalk"
+    assert r.clarifying_question == "Is it a hole, or has the road sunk down?"
+    assert llm.calls == 2               # second call = the question writer
+    # The question compares the LLM's pick with retrieval's top match.
+    assert "Damaged Concrete Sidewalk" in llm.prompts[1]
+    assert "Road Pothole / Road Damage" in llm.prompts[1]
 
 
-def test_missing_llm_question_gets_template_fallback():
-    r = classify("pothole", llm=FakeLLM(reply(choice=5, clarifying_question="")), retriever=fake_retriever)
+def test_question_writer_failure_gets_template():
+    llm = FakeLLM(reply(choice=5), "garbage", "more garbage")
+    r = classify("pothole", llm=llm, retriever=fake_retriever)
     assert "Road Pothole / Road Damage" in r.clarifying_question
+
+
+def test_classifier_ignores_llm_question_field():
+    """The classifier's own question is not used; only ask_question writes one."""
+    r = classify("pothole", llm=FakeLLM(reply(choice=1, clarifying_question="ignored?")),
+                 retriever=fake_retriever)
+    assert r.clarifying_question is None

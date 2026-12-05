@@ -6,12 +6,29 @@ duplicates, flag safety risks, and route it to the right City division.
 **Status: Phase 1 done — RAG intake agent + evaluation.**
 Later phases: LangGraph multi-agent flow (duplicates, safety, routing), Streamlit UI.
 
-## How Phase 1 works
+## How it works
 
 ```
 complaint ──► retrieve top-5 request types ──► LLM picks ONE by number ──► IntakeResult
-              (MiniLM embeddings + ChromaDB)    (Anthropic/OpenAI/Ollama)   (pydantic)
+              (e5 embeddings + ChromaDB)        (Anthropic/OpenAI/Ollama)   (pydantic)
 ```
+
+Since Phase 2 step 3 these steps run as a **LangGraph** graph (`src/triage/graph.py`):
+
+```mermaid
+graph TD
+    START([start]) --> retrieve
+    retrieve --> classify
+    classify -- "confidence < 0.6" --> ask_question
+    classify -- "otherwise" --> finalize
+    ask_question --> finalize
+    finalize --> END([end])
+```
+
+- **classify**: the LLM picks 1 of 5. Confidence is computed from evidence: 0.9 if
+  the LLM agrees with retrieval's #1, 0.7 for #2, 0.4 for #3-5.
+- **ask_question**: only when unsure, a *second* LLM call writes a question that
+  separates the LLM's pick from retrieval's top match, in the resident's language.
 
 1. **Catalogue** (`data/catalog.json`): the 60 highest-volume *problem* request
    types from the City's 2025 open data, each with its division, yearly volume,
@@ -33,7 +50,9 @@ complaint ──► retrieve top-5 request types ──► LLM picks ONE by numb
 | Prompt-based JSON + pydantic instead of each provider's native structured output | One code path that behaves the same on Anthropic, OpenAI and Ollama. |
 | Ollama via its OpenAI-compatible endpoint | Two client code paths instead of three. |
 | Excluded transactional types (bin size swaps, publication requests, water on/off) | They're service requests, not problems to triage (see `EXCLUDED` in `build_catalog.py`). |
-| Plain functions now, LangGraph in Phase 2 | With one agent a graph adds nothing; `retrieve` and `classify` become nodes later. |
+| LangGraph graph, nodes are plain functions | The conditional "ask a question?" branch is the first real decision point; safety, duplicate and routing agents become more nodes. |
+| Confidence from agreement, not the LLM's self-rating | The LLM rated itself 0.8-1.0 on every complaint; agreement with retrieval separates 98% from 40% accuracy. |
+| Clarifying question = separate LLM call | Making the classifier also always write a question cost 2.6 points of accuracy (step 2). |
 
 ### Data quirks handled (`build_catalog.py`)
 - The CSV is **Windows-1252**, not UTF-8.
@@ -66,6 +85,7 @@ You only need it to rebuild the catalogue; `data/catalog.json` is committed.
 | Build the vector index | `make index` |
 | Classify one complaint | `make run Q="water bubbling up near the school"` |
 | …without an LLM | `.venv/bin/python -m triage.cli --retrieval-only "..."` |
+| Print the agent graph (Mermaid) | `.venv/bin/python -m triage.graph` |
 | Run the evaluation | `make eval` (or `.venv/bin/python eval/run_eval.py --no-llm`) |
 | Tests | `make test` |
 
