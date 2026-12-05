@@ -90,6 +90,19 @@ Results (151 complaints, LLM = `llama3.1:8b` via Ollama, run locally on CPU):
 | retrieval only | 69.5% | 87.4% | 90.7% | 87.4% | 75.0% | 7.7% |
 | **RAG agent** | **80.1%** | **90.7%** | 90.7% | **91.4%** | 75.0% | 15.4% |
 
+### Phase 2, step 1: multilingual embeddings
+Swapped `all-MiniLM-L6-v2` (English-only) for `intfloat/multilingual-e5-small`
+after comparing three models on retrieval alone (e5 had the best top-5: 96.0%).
+
+| RAG agent | top-1 | top-3 | division | hazard top-1 | non-English top-1 |
+|---|---|---|---|---|---|
+| English MiniLM (Phase 1) | 80.1% | 90.7% | 91.4% | 75.0% | 15.4% |
+| multilingual e5-small | **85.4%** | **96.0%** | **95.4%** | **95.0%** | **76.9%** |
+
+Non-English went from 2/13 to 10/13 correct. Remaining errors are mostly
+look-alike categories (water service leak vs watermain break, private vs
+public dumping). Confidence is still uncalibrated (all 151 rated ≥ 0.6).
+
 Takeaways:
 - **RAG beats keyword matching by 25 points top-1** (55% → 80%), and beats retrieval
   alone by ~11 points: the LLM reads the whole complaint and fixes ranking mistakes.
